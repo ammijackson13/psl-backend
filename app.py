@@ -20,7 +20,7 @@ BASE_VIDEO_PATH = "PSL_Videos"
 # ============================================================
 
 print("📥 Loading AI Model and Labels for Flutter API...")
-model = load_model(MODEL_NAME)
+model = load_model(MODEL_NAME, compile=False)
 
 with open(LABELS_FILE, 'r') as f:
     actions = [line.strip() for line in f.readlines()]
